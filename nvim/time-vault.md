@@ -65,6 +65,7 @@ raw notes, short version. build order = top to bottom.
 ## pending
 
 - git init + first commit in ~/.config/nvim (gitsigns needs repo)
-- confirm gruvbox + base46 split works (load only statusline, whichkey, git cache; chadrc theme gruvbox)
-- check built-in gc before keeping Comment.nvim
 - :Lazy clean leftovers
+
+
+

@@ -8,12 +8,12 @@ return {
 				null_ls.builtins.formatting.black,
 				null_ls.builtins.formatting.isort,
 				null_ls.builtins.formatting.prettier.with({
-					filetypes = {"html", "css"},
+					filetypes = { "html", "css" },
 					--extra_args = {"--tab-width", "2"},
 				}),
 			},
 		})
 
-		vim.keymap.set("n", "<leader>gf", vim.lsp.buf.format, { desc = "Format File" })
+		vim.keymap.set("n", "<leader>cf", vim.lsp.buf.format, { desc = "Format File" })
 	end,
 }
